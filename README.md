@@ -1,0 +1,1 @@
+# kalkulacka_vypocet_pretoku_fotovoltaika
